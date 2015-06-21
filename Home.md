@@ -3,7 +3,7 @@
 Since vc4 build is WIP, it's not documented on README
 
 After 'repo sync' step of https://github.com/peyo-hd/local_manifests,
-do 'git checkout vc4' for following source folder.
+do 'git checkout vc4' on following sources.
 - kernel/rpi
 - external/mesa3d
 - hardware/drm_gralloc
