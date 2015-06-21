@@ -12,5 +12,6 @@ do 'git checkout vc4' on following sources.
 
 Then follow README of https://github.com/peyo-hd/device_brcm_rpi2
 
-For vc4 original work, refer to http://dri.freedesktop.org/wiki/VC4 
+For vc4 original work of Eric Anholt, refer to http://dri.freedesktop.org/wiki/VC4 
+And his github : https://github.com/anholt
 
