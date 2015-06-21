@@ -30,7 +30,7 @@ java.util.ConcurrentModificationException
     @@ -400,7 +400,7 @@ public class AssetAtlasService extends IAssetAtlas.Stub {
              // Don't bother with an extra thread if there's only one processor
     -        int cpuCount = Runtime.getRuntime().availableProcessors();
-    +        int cpuCount = 1;//Runtime.getRuntime().availableProcessors();
+    +        int cpuCount = 1;
              if (cpuCount == 1) {
                  new ComputeWorker(MIN_SIZE, MAX_SIZE, STEP, bitmaps, pixelCount, results, null).run();
 
