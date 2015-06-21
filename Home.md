@@ -26,13 +26,13 @@ In that case, work-around it by applying the patch upon framework/base.
  	`at java.util.Collections.sort(Collections.java:1888)`
  	`at com.android.server.AssetAtlasService.computeBestConfiguration(AssetAtlasService.java:428)`
 
-`/services/core/java/com/android/server/AssetAtlasService.java`
-`@@ -400,7 +400,7 @@ public class AssetAtlasService extends IAssetAtlas.Stub {`
-         `// Don't bother with an extra thread if there's only one processor`
-`-        int cpuCount = Runtime.getRuntime().availableProcessors();`
-`+        int cpuCount = 1;//Runtime.getRuntime().availableProcessors();`
-         `if (cpuCount == 1) {`
-             `new ComputeWorker(MIN_SIZE, MAX_SIZE, STEP, bitmaps, pixelCount, results, null).run();`
+    /services/core/java/com/android/server/AssetAtlasService.java
+    @@ -400,7 +400,7 @@ public class AssetAtlasService extends IAssetAtlas.Stub {
+             // Don't bother with an extra thread if there's only one processor
+    -        int cpuCount = Runtime.getRuntime().availableProcessors();
+    +        int cpuCount = 1;//Runtime.getRuntime().availableProcessors();
+             if (cpuCount == 1) {
+                 new ComputeWorker(MIN_SIZE, MAX_SIZE, STEP, bitmaps, pixelCount, results, null).run();
 
 
 
