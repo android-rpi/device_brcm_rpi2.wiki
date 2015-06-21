@@ -1,6 +1,7 @@
 ### How to use vc4 drm/mesa driver
 
-Since vc4 build is WIP, it's not documented on README
+Since vc4 build is unstable (but barely working),
+it's not documented on the README
 
 After 'repo sync' step of https://github.com/peyo-hd/local_manifests,
 do 'git checkout vc4' on following sources.
