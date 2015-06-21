@@ -1,4 +1,4 @@
-# How to use vc4 drm/mesa driver
+### How to use vc4 drm/mesa driver
 
 Since vc4 build is unstable (but barely working),
 it's not documented on the README
