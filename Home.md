@@ -4,7 +4,7 @@ Screen resolution
 - Default build (framebuffer mode) : 1280x720
    : Any monitor/TV which support this resolution could be connected.
 - vc4 build : 1920x1080
-   : Only full HD monitor or TV could be used.
+   : Only full HD monitor/TV could be used.
 
 Keymap with generic PC keyboard
 - F1 : Home
