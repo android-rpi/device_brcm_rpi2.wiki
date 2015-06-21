@@ -1,3 +1,24 @@
+### Usage 
+
+Screen resolution
+- Default build (framebuffer mode) : 1280x720
+   : Any monitor/TV which support this resolution could be connected.
+- vc4 build : 1920x1080
+   : Only full HD monitor or TV could be used.
+
+Keymap with generic PC keyboard
+- F1 : Home
+- F2 : Back
+- F3 : Menu
+- F11 : Volume Down
+- F12 : Volume Up
+
+ADB connection
+- Boot the android image with ethernet connected.
+- Check IP address of the board at Settings->About->Status
+- At host do  'adb connect <ip address>'
+
+
 ### How to use vc4 drm/mesa driver
 
 Since vc4 build is still unstable & slow (but working),
