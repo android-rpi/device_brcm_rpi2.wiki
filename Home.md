@@ -25,7 +25,6 @@ it's not documented on the README
 After 'repo sync' step of https://github.com/peyo-hd/local_manifests/tree/marshmallow
 do 'git checkout vc4' on following sources.
 - kernel/rpi
-- external/mesa3d
 - device/brcm/rpi2
 
 Then follow README of https://github.com/peyo-hd/device_brcm_rpi2/tree/vc4
