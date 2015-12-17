@@ -4,9 +4,7 @@ Do 'git checkout vc4' on following sources.
 * kernel/rpi
 * device/brcm/rpi2
 
-Apply following patch under frameworks/base
-
-To prevent logcat flood by mouse event
+Apply following patch under frameworks/base, to prevent logcat flood by mouse event
 
      core/java/android/view/GestureDetector.java
      @@ line 490 @@ public class GestureDetector {
