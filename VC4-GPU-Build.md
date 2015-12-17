@@ -6,7 +6,7 @@ Do 'git checkout vc4' on following sources.
 
 Apply following patch under frameworks/base
 
-* To prevent logcat flood by mouse event
+To prevent logcat flood by mouse event
 
      core/java/android/view/GestureDetector.java
      @@ line 490 @@ public class GestureDetector {
