@@ -13,8 +13,8 @@ ADB connection
 - Check IP address of the board at Settings->About->Status
 - At host do  'adb connect <ip address>'
 
-### Avoid logcat flood by mouse event
-Apply following patch under frameworks/base
+### Avoid logcat flood
+Apply following patch under frameworks/base, to avoid logcat flood by mouse event.
 
      core/java/android/view/GestureDetector.java
      @@ line 490 @@ public class GestureDetector {
