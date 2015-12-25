@@ -31,3 +31,16 @@ Apply following patch under frameworks/base, to avoid logcat flood by mouse even
      +            return false;
      +        }
               if (mInputEventConsistencyVerifier != null) {
+
+
+### Avoid screen flashing
+On eng build, Strict mode behavior - flash screen when apps do long operations 
+on main thread - is enabled by default. We can avoid it by applying following patch.
+This option could be turned on via Settings -> Developer options -> Strict mode enabled.
+
+
+    core/java/android/os/StrictMode.java
+    @@ line 1068 @@ public final class StrictMode {
+         if (IS_ENG_BUILD) {
+    -            doFlashes = true;
+         }
