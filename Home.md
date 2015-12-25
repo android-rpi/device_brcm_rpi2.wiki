@@ -7,6 +7,8 @@ Keymap with generic PC keyboard
 - F1 : Home
 - F2 : Back
 - F3 : Menu
+- F11 : Volume Down
+- F12 : Volume Up
 
 ADB connection
 - Boot the android image with ethernet connected.
