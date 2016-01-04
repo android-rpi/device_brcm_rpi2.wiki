@@ -35,7 +35,8 @@ Apply following patch under frameworks/base, to avoid logcat flood by mouse even
 
 ### Avoid screen flashing
 On eng build, Strict mode behavior - flash screen when apps do long operations 
-on main thread - is enabled by default. We can avoid it by applying following patch.
+on main thread - is enabled by default. We can avoid it by applying following patch 
+under frameworks/base. 
 This option could be turned on via Settings -> Developer options -> Strict mode enabled.
 
 
@@ -43,4 +44,19 @@ This option could be turned on via Settings -> Developer options -> Strict mode 
     @@ line 1068 @@ public final class StrictMode {
          if (IS_ENG_BUILD) {
     -            doFlashes = true;
+         }
+
+
+### Enable SW video decoder
+HW video decoder is not ready yet. SW mode could be used by applying following patch
+under frameworks/av - with limited size & performance.
+
+    media/libstagefright/colorconversion/SoftwareRenderer.cpp
+    @@ line 113 @@ void SoftwareRenderer::resetFormatIfChanged(const sp<AMessage> &format) {
+         case OMX_TI_COLOR_FormatYUV420PackedSemiPlanar:
+         {
+    -            halFormat = HAL_PIXEL_FORMAT_YV12;
+    -            bufWidth = (mCropWidth + 1) & ~1;
+    -            bufHeight = (mCropHeight + 1) & ~1;
+             break;
          }
