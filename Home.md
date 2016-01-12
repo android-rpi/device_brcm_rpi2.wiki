@@ -38,7 +38,7 @@ Currently mesa3d vc4 build is supporting only following formats.
 * RGB 565, Alpha 0, Depth 24 or 0, Stencil 8 or 0
 * RGB 888, Alpha 8, Depth 24 or 0, Stencil 8 or 0
 
-Then apply following patch under frameworks/base, to modify EGL config selecotr.
+Then apply following patch under frameworks/base, to modify default EGL config.
 
 
     opengl/java/android/opengl/GLSurfaceView.java
