@@ -33,6 +33,21 @@ Apply following patch under frameworks/base, to avoid logcat flood by mouse even
               if (mInputEventConsistencyVerifier != null) {
 
 
+### Enable GLSurfaceView
+Currently mesa3d vc4 build is supporting only following formats.
+* RGB 565, Alpha 0, Depth 24 or 0, Stencil 8 or 0
+* RGB 888, Alpha 8, Depth 24 or 0, Stencil 8 or 0
+
+Then apply following patch under frameworks/base, to modify EGL config selecotr.
+
+
+    opengl/java/android/opengl/GLSurfaceView.java
+    @@ line 976 @@ public class GLSurfaceView extends SurfaceView implements SurfaceHolder.Callback
+             public SimpleEGLConfigChooser(boolean withDepthBuffer) {
+    -            super(8, 8, 8, 0, withDepthBuffer ? 16 : 0, 0);
+    +            super(8, 8, 8, 8, withDepthBuffer ? 24 : 0, 0);
+             }
+
 ### Avoid screen flashing
 On eng build, Strict mode behavior - flash screen when apps do long operations 
 on main thread - is enabled by default. We can avoid it by applying following patch 
