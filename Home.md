@@ -75,3 +75,18 @@ under frameworks/av - with limited size & performance.
     -            bufHeight = (mCropHeight + 1) & ~1;
              break;
          }
+
+
+
+### How to apply Android TV Leanback Launcher
+Find latest version of Launcher binary in following link.
+
+https://developers.google.com/android/nexus/drivers#fugu
+
+Extract the binary package on top of the Android source, 
+Then LeanbackLauncher apk will be placed on below path.
+
+vendor/google/fugu/proprietary/LeanbackLauncher.apk
+
+After that, do step of Android build. 
+Launcher2 will be replaced by LeanbackLauncher.
