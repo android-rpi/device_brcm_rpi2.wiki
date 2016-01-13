@@ -83,10 +83,14 @@ Find latest version of Launcher binary in following link.
 
 https://developers.google.com/android/nexus/drivers#fugu
 
+Before doing Android build step,
 Extract the binary package on top of the Android source, 
 Then LeanbackLauncher apk will be placed on below path.
 
 vendor/google/fugu/proprietary/LeanbackLauncher.apk
 
-After that, do step of Android build. 
-Launcher2 will be replaced by LeanbackLauncher.
+After that do Android build, then check Launcher2 is replaced by LeanbackLauncher under 
+
+out/target/product/rpi2/system/priv-app
+
+If not, remove Launcher2 in the folder and restart Android build.
