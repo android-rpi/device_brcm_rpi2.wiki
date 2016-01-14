@@ -89,8 +89,7 @@ Then LeanbackLauncher apk will be placed on below path.
 
 vendor/google/fugu/proprietary/LeanbackLauncher.apk
 
-After that do Android build, then check Launcher2 is replaced by LeanbackLauncher under 
+After that do Android build and write target filesystem.
+Check Launcher2 is replaced by LeanbackLauncher on target SD card's /system/priv-app filder.
 
-out/target/product/rpi2/system/priv-app
-
-If not, remove Launcher2 in the folder and restart Android build.
+If both launchers co-exist. Remove Launcher2 by mounting the SD card on host PC.
