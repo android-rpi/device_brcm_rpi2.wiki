@@ -85,7 +85,7 @@ https://developers.google.com/android/nexus/drivers#fugu
 
 Before doing Android build step,
 Extract the binary package on top of the Android source, 
-Then LeanbackLauncher apk will be placed on below path.
+Then LeanbackLauncher apk will be placed on the path below.
 
 vendor/google/fugu/proprietary/LeanbackLauncher.apk
 
