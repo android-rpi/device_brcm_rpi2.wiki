@@ -13,7 +13,7 @@ Keymap with generic PC keyboard
 ADB connection
 - Boot the android image with ethernet connected.
 - Check IP address of the board at Settings->About->Status
-- At host do  'adb connect <ip address>'
+- At host do  'adb connect [IP address]'
 
 ### Avoid logcat flood
 Apply following patch under frameworks/base, to avoid logcat flood by mouse event.
