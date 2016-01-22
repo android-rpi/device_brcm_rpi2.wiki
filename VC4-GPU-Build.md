@@ -11,6 +11,6 @@ Among 1GB DRAM on Rpi2 board, amount of GPU side memory could be
 changed with CONFIG_CMA_SIZE_MBYTES in the file -
 kernel/rpi/arch/arm/configs/bcm2709_defconfig
 
-Current value is 256. It could be increased to 384 or more. 
+Current value is 256. It could be increased to 320 or more. 
 But there is critical side-effect of ARM side memory reduction.
 Android could suffer from frequent Out-of-Memory.
