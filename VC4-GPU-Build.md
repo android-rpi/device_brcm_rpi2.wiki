@@ -1,4 +1,4 @@
-Raspberry Pi 2 default build is now VC4 GPU based.
+Raspberry Pi 2 default build is now VC4 GPU enabled.
 
 Follow README of https://github.com/peyo-hd/local_manifests & https://github.com/peyo-hd/device_brcm_rpi2
 
