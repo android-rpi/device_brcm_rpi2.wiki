@@ -90,6 +90,6 @@ Then LeanbackLauncher apk will be placed on the path below.
 vendor/google/fugu/proprietary/LeanbackLauncher.apk
 
 After that do Android build and write target filesystem.
-Check Launcher2 is replaced by LeanbackLauncher on target SD card's /system/priv-app filder.
+Check Launcher2 is replaced by LeanbackLauncher on target SD card's /system/priv-app folder.
 
 If both launchers co-exist. Remove Launcher2 by mounting the SD card on host PC.
